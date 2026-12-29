@@ -1,0 +1,14 @@
+[package]
+name = "send-view"
+version = "0.1.0"
+edition = "2024"
+description = "Transfer a value for shared access and destruction only"
+repository = "https://github.com/byte-sourcerer/send-view-rs"
+publish = false
+
+[features]
+default = ["alloc"]
+alloc = ["send-drop/alloc"]
+
+[dependencies]
+send-drop = { git = "https://github.com/byte-sourcerer/send-drop-rs", rev = "03eb0ea4be9f19fec9ad44676e9aaaeee35a05b4", default-features = false }
